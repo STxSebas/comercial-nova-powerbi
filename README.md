@@ -4,6 +4,16 @@
 
 Comercial Nova 2026 is a business intelligence portfolio project developed using simulated commercial data. The objective was to analyze sales performance, profitability, product returns and business trends through interactive Power BI dashboards.
 
+## Dashboard Preview
+
+### Executive Dashboard
+
+![Executive Dashboard](DashboardEjecutivo.png)
+
+### Executive Conclusions
+
+![Executive Conclusions](ConclusionesEjecutivas.png)
+
 ## Tools & Technologies
 
 - **Power BI:** Data visualization and interactive dashboards.
