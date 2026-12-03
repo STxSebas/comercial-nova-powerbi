@@ -78,3 +78,12 @@ The Computing category accounted for approximately 65.5% of the overall sales de
 ## Project Disclaimer
 
 This is an educational portfolio project. All datasets and business information are simulated and do not represent a real company or actual commercial transactions.
+
+
+## Download the Power BI Project
+
+You can download the complete Power BI report here:
+
+[Download Comercial Nova 2026 (.pbix)](COMERCIAL%20NOVA%20PROYECTO%20POWER%20BI%202026.pbix)
+
+Open the file using Microsoft Power BI Desktop.
