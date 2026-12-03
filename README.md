@@ -84,6 +84,6 @@ This is an educational portfolio project. All datasets and business information 
 
 You can download the complete Power BI report here:
 
-[Download Comercial Nova 2026 (.pbix)](https://github.com/STxSebas/comercial-nova-powerbi/raw/refs/heads/main/COMERCIAL%20NOVA%20PROYECTO%20POWER%20BI%202026.pbix)
+[refs/heads/main/COMERCIAL%20NOVA%20PROYECTO%20POWER%20BI%202026.pbix)](https://github.com/STxSebas/comercial-nova-powerbi/raw/refs/heads/main/COMERCIAL%20NOVA%20%20PROYECTO%20POWER%20BI%202026.pbix)
 
 Open the file using Microsoft Power BI Desktop.
